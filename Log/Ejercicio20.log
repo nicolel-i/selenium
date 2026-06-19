@@ -1,0 +1,26 @@
+jun 18, 2026 9:38:23 P. M. Ejercicio20 main
+INFORMACIÓN: ===== INICIO DE LA PRUEBA =====
+jun 18, 2026 9:38:26 P. M. Ejercicio20 main
+INFORMACIÓN: Navegador maximizado
+jun 18, 2026 9:38:30 P. M. Ejercicio20 main
+INFORMACIÓN: Página principal de Automation Exercise abierta
+jun 18, 2026 9:38:30 P. M. Ejercicio20 capturar
+INFORMACIÓN: Tomando captura: 01_home
+jun 18, 2026 9:38:30 P. M. Ejercicio20 capturar
+INFORMACIÓN: Captura almacenada en: C:\Users\User\IdeaProjects\PruebasFuncionales\evidencias\01_home.png
+jun 18, 2026 9:38:30 P. M. Ejercicio20 main
+INFORMACIÓN: Captura 01_home guardada
+jun 18, 2026 9:38:31 P. M. Ejercicio20 main
+GRAVE: Error durante la ejecución: no such element: Unable to locate element: {"method":"link text","selector":"Products"}
+  (Session info: chrome=149.0.7827.116)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '20.0.2.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [097f780f534b55c3c530c2d16275a7eb, findElement {using=link text, value=Products}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.116, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51660}, goog:processID: 27868, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51660/devtoo..., se:cdpVersion: 149.0.7827.116, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 097f780f534b55c3c530c2d16275a7eb
+jun 18, 2026 9:38:31 P. M. Ejercicio20 main
+INFORMACIÓN: Navegador cerrado
+jun 18, 2026 9:38:31 P. M. Ejercicio20 main
+INFORMACIÓN: ===== FIN DE LA PRUEBA =====

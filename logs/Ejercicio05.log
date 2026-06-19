@@ -1,0 +1,26 @@
+jun 18, 2026 9:58:56 P. M. Ejercicio05 main
+INFORMACIÓN: ===== INICIO DE LA PRUEBA =====
+jun 18, 2026 9:58:58 P. M. Ejercicio05 main
+INFORMACIÓN: Navegador maximizado
+jun 18, 2026 9:58:59 P. M. Ejercicio05 main
+INFORMACIÓN: Página principal de Demoblaze abierta
+jun 18, 2026 9:58:59 P. M. Ejercicio05 capturar
+INFORMACIÓN: Tomando captura: 01_home
+jun 18, 2026 9:58:59 P. M. Ejercicio05 capturar
+INFORMACIÓN: Captura almacenada en: C:\Users\User\IdeaProjects\PruebasFuncionales\evidencias\01_home.png
+jun 18, 2026 9:58:59 P. M. Ejercicio05 main
+INFORMACIÓN: Captura 01_home guardada
+jun 18, 2026 9:58:59 P. M. Ejercicio05 main
+GRAVE: Error durante la ejecución: no such element: Unable to locate element: {"method":"link text","selector":"Samsung galaxy s6"}
+  (Session info: chrome=149.0.7827.116)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '20.0.2.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6eaa8841148da63e5e3d5317ba9b5b87, findElement {value=Samsung galaxy s6, using=link text}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.116, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50054}, goog:processID: 2924, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50054/devtoo..., se:cdpVersion: 149.0.7827.116, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6eaa8841148da63e5e3d5317ba9b5b87
+jun 18, 2026 9:59:00 P. M. Ejercicio05 main
+INFORMACIÓN: Navegador cerrado
+jun 18, 2026 9:59:00 P. M. Ejercicio05 main
+INFORMACIÓN: ===== FIN DE LA PRUEBA =====

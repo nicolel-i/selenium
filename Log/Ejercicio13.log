@@ -1,0 +1,30 @@
+jun 18, 2026 9:36:51 P. M. Ejercicio13 main
+INFORMACIÓN: ===== INICIO DE LA PRUEBA =====
+jun 18, 2026 9:36:54 P. M. Ejercicio13 main
+INFORMACIÓN: Navegador maximizado
+jun 18, 2026 9:36:57 P. M. Ejercicio13 main
+INFORMACIÓN: Página de productos abierta
+jun 18, 2026 9:36:57 P. M. Ejercicio13 main
+INFORMACIÓN: Campo de búsqueda encontrado
+jun 18, 2026 9:36:58 P. M. Ejercicio13 main
+INFORMACIÓN: Texto de búsqueda ingresado: ProductoXYZ123
+jun 18, 2026 9:36:58 P. M. Ejercicio13 capturar
+INFORMACIÓN: Tomando captura: 01_busqueda
+jun 18, 2026 9:36:58 P. M. Ejercicio13 capturar
+INFORMACIÓN: Captura almacenada en: C:\Users\User\IdeaProjects\PruebasFuncionales\evidencias\01_busqueda.png
+jun 18, 2026 9:36:58 P. M. Ejercicio13 main
+INFORMACIÓN: Captura 01_busqueda guardada
+jun 18, 2026 9:36:59 P. M. Ejercicio13 main
+GRAVE: Error durante la ejecución: element click intercepted: Element <button type="button" id="submit_search" class="btn btn-default btn-lg">...</button> is not clickable at point (503, 473). Other element would receive the click: <iframe id="aswift_5" name="aswift_5" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="1005" height="124" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260617/r20190131/zrt_lookup_fy2021.html#RS-1-&amp;adk=1812271801&amp;client=ca-pub-1677597403311019&amp;fa=1&amp;ifi=6&amp;uci=a!6&amp;btvi=2" data-google-container-id="a!6" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CK2q_NOikpUDFQ8rBgAdT5AQig" data-load-complete="true"></iframe>
+  (Session info: chrome=149.0.7827.116)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '20.0.2.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [49d3629d7adc770ada32d596947110c6, clickElement {id=f.2CCFF52C786D94096E5F3A5FC2AB5794.d.942DAFD29A9730C513671F6F0A6F6E74.e.30}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.116, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63534}, goog:processID: 18436, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63534/devtoo..., se:cdpVersion: 149.0.7827.116, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (49d3629d7adc770ada32d596947110c6)] -> id: submit_search]
+Session ID: 49d3629d7adc770ada32d596947110c6
+jun 18, 2026 9:36:59 P. M. Ejercicio13 main
+INFORMACIÓN: Navegador cerrado
+jun 18, 2026 9:36:59 P. M. Ejercicio13 main
+INFORMACIÓN: ===== FIN DE LA PRUEBA =====

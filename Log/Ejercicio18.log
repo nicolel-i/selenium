@@ -1,0 +1,34 @@
+jun 18, 2026 9:37:55 P. M. Ejercicio18 main
+INFORMACIÓN: ===== INICIO DE LA PRUEBA =====
+jun 18, 2026 9:37:57 P. M. Ejercicio18 main
+INFORMACIÓN: Navegador maximizado
+jun 18, 2026 9:37:58 P. M. Ejercicio18 main
+INFORMACIÓN: Página principal de Demoblaze abierta
+jun 18, 2026 9:37:58 P. M. Ejercicio18 capturar
+INFORMACIÓN: Tomando captura: 01_home
+jun 18, 2026 9:37:59 P. M. Ejercicio18 capturar
+INFORMACIÓN: Captura almacenada en: C:\Users\User\IdeaProjects\PruebasFuncionales\evidencias\01_home.png
+jun 18, 2026 9:37:59 P. M. Ejercicio18 main
+INFORMACIÓN: Captura 01_home guardada
+jun 18, 2026 9:37:59 P. M. Ejercicio18 main
+INFORMACIÓN: Se hizo clic en Contact
+jun 18, 2026 9:38:01 P. M. Ejercicio18 capturar
+INFORMACIÓN: Tomando captura: 02_contact
+jun 18, 2026 9:38:01 P. M. Ejercicio18 capturar
+INFORMACIÓN: Captura almacenada en: C:\Users\User\IdeaProjects\PruebasFuncionales\evidencias\02_contact.png
+jun 18, 2026 9:38:01 P. M. Ejercicio18 main
+INFORMACIÓN: Captura 02_contact guardada
+jun 18, 2026 9:38:02 P. M. Ejercicio18 main
+GRAVE: Error durante la ejecución: element click intercepted: Element <a class="nav-link" data-toggle="modal" data-target="#videoModal" href="#">...</a> is not clickable at point (894, 37). Other element would receive the click: <div class="modal fade show" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" style="display: block;">...</div>
+  (Session info: chrome=149.0.7827.116)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '20.0.2.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3a7f52e8588085b5b482f75334e63eeb, clickElement {id=f.556216D7D3218A98E322426E70F686C4.d.0BA1A32616135DD8F20C691F3630234D.e.79}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.116, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53381}, goog:processID: 1988, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53381/devtoo..., se:cdpVersion: 149.0.7827.116, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (3a7f52e8588085b5b482f75334e63eeb)] -> link text: About us]
+Session ID: 3a7f52e8588085b5b482f75334e63eeb
+jun 18, 2026 9:38:02 P. M. Ejercicio18 main
+INFORMACIÓN: Navegador cerrado
+jun 18, 2026 9:38:02 P. M. Ejercicio18 main
+INFORMACIÓN: ===== FIN DE LA PRUEBA =====
